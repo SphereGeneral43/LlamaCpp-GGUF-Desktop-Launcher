@@ -26,4 +26,4 @@
 Ready to get started? Head over to the releases page to download the latest version for your operating system:
 
 [📦 Go to Releases](../../releases)
-            
+             
